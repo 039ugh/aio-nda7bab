@@ -9,7 +9,8 @@
 <meta name="theme-color" content="#000000">
 <!-- Web-deštník AIO (poručení Nikity 29. 11. 2026 ~20:05 přes hub): vzhled tmavé hlavní v2 (typ Numa), nová struktura.
      Čísla jen se zdrojem: test 21. 11. 2026 (2 ze 7, 15 h, 39 h), ukázka 24. 11. 2026 (26 s).
-     Ceník: ~/Desktop/aio/docs/tarify-2026-11-29.md, odd. 3 — schváleno Nikitou 29. 11. 20:19 (#tarify, 1129-201539-aio-1106f1). Formulář: POST /api/leads/aio-filter (LEADS). -->
+     Start „od 790 Kč/měs“ — předběžně (nabídka systems.aimagor.com/#pripojeni, slova Nikity 29. 11.), finál po výpočtu minut AIO.
+     Business — cenu dodá AIO (viditelná značka). Formulář: POST /api/leads/aio-filter (LEADS). -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
@@ -44,7 +45,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .h2{font-size:38px;line-height:1.2;font-weight:500;letter-spacing:-.02em;color:var(--tx)}
 .h2c{font-size:clamp(32px,4.4vw,52px);font-weight:500;letter-spacing:-.02em;line-height:1.15}
 .dim{color:var(--tx6)}
-.todo{background:repeating-linear-gradient(-45deg,transparent 0 6px,rgba(255,255,255,.07) 6px 12px);border-radius:4px;padding:0 3px}
+
 .cap{font-size:14px;color:var(--tx6)}
 
 /* okna konverzace */
@@ -82,7 +83,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .lst .tx{min-width:0;flex:1}
 .lst .tx b{display:block;color:#fff;font-weight:600}
 .lst .tx span{display:block;color:var(--tx6);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.lst .new{box-shadow:inset 3px 0 0 var(--ok)}
+
 .stars{color:var(--warn);letter-spacing:2px;font-size:15px}
 .stars i{font-style:normal;color:rgba(255,255,255,.25)}
 
@@ -266,13 +267,12 @@ footer .cp{flex:1 1 100%;font-size:13px;color:var(--tx6);display:flex;flex-wrap:
 
 /* === web-deštník === */
 .mark{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:6px;background:var(--note);border:1px solid var(--noteb);color:#fff;vertical-align:middle}
-.mark.todo2{background:repeating-linear-gradient(-45deg,#3a2a12 0 6px,#4a3616 6px 12px);border-color:rgba(232,212,138,.5);color:var(--warn)}
 .sec{padding-bottom:120px;display:flex;flex-direction:column;gap:24px}
 .sec .lead{color:var(--tx6);font-size:18px;max-width:620px}
 .svc{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .svc .card{overflow:hidden;display:flex;flex-direction:column}
 .svc .t{padding:32px 32px 20px;display:flex;flex-direction:column;gap:10px}
-.svc .t .fn{font-size:13px;color:var(--tx6)}
+.svc .t .get{font-size:15px;color:var(--tx);padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.06)}.svc .t .get b{font-weight:600}.svc .t .tar{font-size:14px;font-weight:500;color:var(--tx8);text-decoration:underline;text-underline-offset:3px}
 .svc h3{font-size:24px;font-weight:500;letter-spacing:-.01em;line-height:1.25}
 .svc .t p{color:var(--tx8);font-size:15px}
 .svc .v{margin-top:auto;background:var(--g-f1);padding:28px 28px 0}
@@ -375,7 +375,7 @@ fieldset[aria-invalid=true] .ch span{border-color:var(--bad)}
         <div class="row"><span class="dim">Proces</span><span>Telefon, web</span></div>
         <div class="row"><span class="dim">Lidí</span><span>5–20</span></div>
         <div class="row"><span class="dim">Poptávek</span><span>50–200 / měs</span></div>
-        <div class="row"><span class="dim">Rozpočet</span><span>5–20 tis. Kč / měs</span></div>
+        <div class="row"><span class="dim">Rozpočet</span><span>5–20 tis. / měs</span></div>
       </div>
     </div>
   </div>
@@ -389,42 +389,42 @@ fieldset[aria-invalid=true] .ch span{border-color:var(--bad)}
 </section>
 
 <section id="co-delame" class="wrap sec" aria-labelledby="h-c">
-  <h2 class="h2 rv" id="h-c">Co automatizujeme,<br><span class="dim">čtyři věci, které firmám nejvíc berou čas</span></h2>
+  <h2 class="h2 rv" id="h-c">Co pro vás uděláme,<br><span class="dim">čtyři úlohy, které vám dnes berou čas</span></h2>
   <div class="svc">
     <article class="card rv">
-      <div class="t"><span class="fn">Telefon</span><h3>AI asistent na telefonu</h3><p>Když nikdo nebere, hovor vezme AI. Zjistí, co volající chce, a&nbsp;pošle vám shrnutí. Vždy řekne, že je AI.</p></div>
-      <div class="v"><div class="mock chat" role="img" aria-label="Zmeškaný hovor: přepis a shrnutí">
-        <div class="mh"><span class="dim">Telefon · 12:14 · nikdo nebere</span><span class="st w">AI bere</span></div>
-        <div class="in"><b>Volající</b><br>Potřeboval bych přezout na zimní, máte tento týden volno?</div>
-        <div class="note"><b>Shrnutí:</b> přezutí, tento týden, zavolat zpět do 15:00.</div>
+      <div class="t"><h3>Zvedneme telefon, když vy nemůžete</h3><p>Volá zákazník a&nbsp;nikdo nebere? Hovor vezme AI asistent, zjistí, co volající chce, a&nbsp;hned vám pošle e-mail: kdo volal, číslo a&nbsp;co potřebuje.</p><p class="get"><b>Dostanete:</b> žádný ztracený hovor, shrnutí každého hovoru do e-mailu.</p><a class="tar" href="#cenik">Tarif Start · 790&nbsp;Kč měsíčně →</a></div>
+      <div class="v"><div class="mock chat" role="img" aria-label="E-mail, který přijde po hovoru: kdo volal, číslo a co chce">
+        <div class="mh"><span class="dim">Vám do e-mailu · 12:16</span><span class="st ok">Hovor vyřízen</span></div>
+        <div class="in"><b>Zmeškaný hovor 12:14 · vzal AI asistent</b><br>Volal: Jan Novák, 777&nbsp;123&nbsp;456<br>Chce: přezout na zimní, tento týden<br>Prosí: zavolat zpět do 15:00</div>
       </div></div>
     </article>
     <article class="card rv">
-      <div class="t"><span class="fn">Web a&nbsp;e-mail</span><h3>Odpověď na každý dotaz hned</h3><p>Dotazy z&nbsp;webu, e-mailu a&nbsp;sociálních sítí dostanou věcnou odpověď do minuty. Česky, ve dne i&nbsp;v&nbsp;noci.</p></div>
-      <div class="v"><div class="mock chat" role="img" aria-label="Dotaz z webu a odpověď AIO">
-        <div class="mh"><span class="dim">Web · 22:47</span><span class="st ok">Odpovězeno</span></div>
+      <div class="t"><h3>Odpovíme na dotazy z&nbsp;webu a&nbsp;e&#8209;mailu, i&nbsp;v&nbsp;noci</h3><p>Zákazník napíše večer nebo o&nbsp;víkendu a&nbsp;do minuty dostane věcnou odpověď: otevírací dobu, cenu, volný termín. Co AI neví, nevymýšlí a&nbsp;předá vám.</p><p class="get"><b>Dostanete:</b> zákazník nečeká do pondělí a&nbsp;nejde ke konkurenci.</p><a class="tar" href="#cenik">Řešení na míru →</a></div>
+      <div class="v"><div class="mock chat" role="img" aria-label="Dotaz z webu v sobotu večer a odpověď AIO">
+        <div class="mh"><span class="dim">Web · sobota 22:47</span><span class="st ok">Odpovězeno</span></div>
         <div class="in">Dobrý den, máte otevřeno i&nbsp;v&nbsp;sobotu?</div>
         <div class="out"><b>AIO</b><br>Dobrý den, v&nbsp;sobotu máme 9–12. Mám vám rezervovat čas?</div>
       </div></div>
     </article>
     <article class="card rv">
-      <div class="t"><span class="fn">Poptávky</span><h3>Zpracování poptávek</h3><p>Všechny poptávky v&nbsp;jedné frontě, roztříděné podle toho, co zákazník chce. Horké hned předá vašemu člověku.</p></div>
-      <div class="v"><div class="mock chat" role="img" aria-label="Fronta poptávek se stavem">
+      <div class="t"><h3>Žádná poptávka se neztratí</h3><p>Poptávky z&nbsp;webu, e-mailu, Facebooku a&nbsp;Instagramu přijdou do jednoho seznamu. AI je roztřídí a&nbsp;ty, kde zákazník chce koupit, hned pošle vašemu obchodníkovi.</p><p class="get"><b>Dostanete:</b> jeden seznam místo pěti schránek a&nbsp;horké poptávky jako první.</p><a class="tar" href="#cenik">Řešení na míru →</a></div>
+      <div class="v"><div class="mock chat" role="img" aria-label="Seznam poptávek seřazený podle toho, jak moc zákazník chce koupit">
+        <div class="mh"><span class="dim">Poptávky · jeden seznam</span><span class="st ok">3 nové</span></div>
         <div class="lst">
-          <div class="new"><div class="tx"><b>Jan N.</b><span>Chci objednat 40 ks na příští týden</span></div><span class="st b">Horká</span></div>
-          <div><div class="tx"><b>Petra S.</b><span>Pošlete prosím ceník</span></div><span class="st w">Teplá</span></div>
-          <div><div class="tx"><b>Martin K.</b><span>Jen se ptám na dostupnost</span></div><span class="st ok">Předáno</span></div>
+          <div><div class="tx"><b>Jan N. · web</b><span>Chci objednat 40 ks na příští týden</span></div><span class="st b">Horká</span></div>
+          <div><div class="tx"><b>Petra S. · Instagram</b><span>Pošlete prosím ceník</span></div><span class="st w">Teplá</span></div>
+          <div><div class="tx"><b>Martin K. · e-mail</b><span>Jen se ptám na dostupnost</span></div><span class="st ok">Odpovězeno</span></div>
         </div>
       </div></div>
     </article>
     <article class="card rv">
-      <div class="t"><span class="fn">CRM a&nbsp;procesy</span><h3>Data tam, kde je čekáte</h3><p>Zákazník a&nbsp;poptávka se zapíšou do vašeho CRM nebo tabulky. Ráno vám přijde přehled toho, co se stalo.</p></div>
-      <div class="v"><div class="mock chat" role="img" aria-label="Ranní přehled">
-        <div class="mh"><span class="dim">Ranní přehled · e-mail</span><span class="st ok">7:00</span></div>
+      <div class="t"><h3>Zápis do CRM a&nbsp;přehledy udělá systém za vás</h3><p>Každý zákazník a&nbsp;poptávka se sami zapíšou do vašeho CRM nebo tabulky. Ráno vám přijde přehled: co přišlo, co je vyřízené a&nbsp;co čeká na vás.</p><p class="get"><b>Dostanete:</b> žádné ruční přepisování a&nbsp;přehled bez ptaní se týmu.</p><a class="tar" href="#cenik">Řešení na míru →</a></div>
+      <div class="v"><div class="mock chat" role="img" aria-label="Ranní přehled v e-mailu">
+        <div class="mh"><span class="dim">Ranní přehled · e-mail 7:00</span><span class="st ok">Zapsáno do CRM</span></div>
         <div class="lst">
-          <div><div class="tx"><b>Nové poptávky</b><span>kolik přišlo a&nbsp;odkud</span></div></div>
-          <div><div class="tx"><b>Horké</b><span>komu byly předány</span></div></div>
-          <div><div class="tx"><b>Čas odpovědi</b><span>podle lidí v&nbsp;týmu</span></div></div>
+          <div><div class="tx"><b>Přišlo včera</b><span>poptávky a&nbsp;hovory podle kanálu</span></div></div>
+          <div><div class="tx"><b>Vyřízeno</b><span>odpovězeno a&nbsp;předáno obchodníkům</span></div></div>
+          <div><div class="tx"><b>Čeká na vás</b><span>co potřebuje rozhodnutí člověka</span></div></div>
         </div>
       </div></div>
     </article>
@@ -435,7 +435,7 @@ fieldset[aria-invalid=true] .ch span{border-color:var(--bad)}
   <h2 class="h2 rv" id="h-p">Případy</h2>
   <article class="card case rv">
     <div class="ct">
-      <div><div class="k">Autosalon · zpracování poptávek</div><h3>Zákazník napíše večer. Salon odpoví za dva dny, nebo vůbec.</h3></div>
+      <h3>Autosalon: zákazník napíše večer. Salon odpoví za dva dny, nebo vůbec.</h3>
       <div><div class="k">Co jsme zjistili</div>
         <div class="kp"><div><b>2 ze 7</b><span>salonů odpovědělo</span></div><div><b>15&nbsp;h</b><span>první odpověď</span></div><div><b>39&nbsp;h</b><span>druhá odpověď</span></div></div>
         <p class="src" style="margin-top:10px">Náš test 21.&nbsp;11.&nbsp;2026: stejný e-mail jako od zákazníka, 7 salonů. <a href="https://aio-site-production.up.railway.app/rychlost-odpovedi">Celý test a&nbsp;metodika</a></p>
@@ -493,28 +493,27 @@ fieldset[aria-invalid=true] .ch span{border-color:var(--bad)}
 
 <section id="cenik" class="wrap sec" aria-labelledby="h-k">
   <h2 class="h2 rv" id="h-k">Ceník</h2>
-  <p class="lead">Nejsme plátci DPH, ceny jsou konečné. Měsíční platba, zrušíte kdykoli.</p>
   <div class="plans">
     <article class="card plan rv">
       <h3>Start</h3>
-      <div class="pr">790&nbsp;Kč<small>měsíčně · asistent vezme hovory, které nestihnete</small></div>
-      <ul><li>60 minut hovorů v&nbsp;ceně (běžný hovor trvá do minuty)</li><li>po každém hovoru e-mail: kdo volal, číslo a&nbsp;co potřebuje</li><li>přepis každého hovoru ve vašem účtu</li><li>spuštění do 24&nbsp;hodin, bez instalačního poplatku</li><li>každá další minuta 8&nbsp;Kč</li></ul>
-      <a class="pill g" href="#filtr">Objednat Start</a>
+      <div class="pr">od 790&nbsp;Kč<small>měsíčně + minuty hovorů <span class="mark">předběžně</span></small></div>
+      <ul><li>AI asistent na telefonu</li><li>Vezme hovor, když nikdo nebere</li><li>Shrnutí každého hovoru e-mailem</li></ul>
+      <a class="pill g" href="#filtr">Chci Start</a>
     </article>
     <article class="card plan hi rv">
       <h3>Business</h3>
-      <div class="pr">2&nbsp;990&nbsp;Kč<small>měsíčně · pro firmy, kde telefon nese tržby</small></div>
-      <ul><li>300 minut v&nbsp;ceně, další minuta 7&nbsp;Kč</li><li>asistent zavolá zpět zákazníkům, kteří vás sami kontaktovali <span class="mark">brzy</span></li><li>až 3 čísla nebo pobočky</li><li>scénář hovoru připravený pro vaši firmu</li><li>týdenní přehled hovorů a&nbsp;podpora ještě týž den</li></ul>
+      <div class="pr"><span class="mark todo2">cena — doplní AIO</span><small>měsíčně</small></div>
+      <ul><li>Telefon jako ve Start</li><li>Odpovědi na web, e-mail a&nbsp;sociální sítě</li><li>Zpracování a&nbsp;předávání poptávek</li></ul>
       <a class="pill" href="#filtr">Chci Business</a>
     </article>
     <article class="card plan rv">
       <h3>Na míru</h3>
-      <div class="pr">od 25&nbsp;000&nbsp;Kč<small>automatizace celých procesů</small></div>
-      <ul><li>poptávky z&nbsp;e-mailu, webu a&nbsp;portálů</li><li>odpovědi zákazníkům a&nbsp;zápis do vašeho CRM</li><li>přehledy pro vedení</li><li>cenu řekneme po krátké analýze, obvykle zhruba desetina toho, co vám systém za rok ušetří nebo přinese</li><li>příklad: <a href="#pripady" style="text-decoration:underline">AIO pro autosalony</a></li></ul>
-      <a class="pill g" href="#filtr">Domluvit 15 minut</a>
+      <div class="pr">Cenu spočítáme<small>podle vašeho procesu</small></div>
+      <ul><li>CRM, tabulky a&nbsp;interní procesy</li><li>Napojení na vaše systémy</li><li>Případ jako u&nbsp;autosalonů</li></ul>
+      <a class="pill g" href="#filtr">Popsat proces</a>
     </article>
   </div>
-  <p class="cap">Asistent se vždy představí jako virtuální asistent. Když vám do 14 dnů od spuštění nebude sedět, vrátíme celou platbu za první měsíc.</p>
+  <p class="cap">Konečné ceny, nejsme plátci DPH.</p>
 </section>
 
 <section id="dotazy" class="wrap faq" aria-labelledby="h-q">
@@ -529,7 +528,7 @@ fieldset[aria-invalid=true] .ch span{border-color:var(--bad)}
   </div>
   <div class="r" role="tabpanel" aria-labelledby="h-q">
     <details class="card" data-t="a" open><summary>Pro koho je AIO?</summary><p>Pro malé a&nbsp;střední firmy, kterým utíkají hovory a&nbsp;poptávky nebo které ztrácí čas ruční prací. První hotový případ máme pro autosalony.</p></details>
-    <details class="card" data-t="a"><summary>Kolik to stojí?</summary><p>Start 790&nbsp;Kč měsíčně, Business 2&nbsp;990&nbsp;Kč měsíčně, automatizace na míru od 25&nbsp;000&nbsp;Kč. Nejsme plátci DPH, ceny jsou konečné.</p></details>
+    <details class="card" data-t="a"><summary>Kolik to stojí?</summary><p>AI asistent na telefonu od 790&nbsp;Kč měsíčně plus minuty hovorů (předběžná cena). Ostatní spočítáme podle vašeho procesu. Konečné ceny, nejsme plátci DPH.</p></details>
     <details class="card" data-t="a"><summary>Co se stane po odeslání formuláře?</summary><p>Do 1&nbsp;pracovního dne se ozveme s&nbsp;návrhem, co automatizovat, a&nbsp;domluvíme krátký hovor.</p></details>
     <details class="card" data-t="b"><summary>Pozná zákazník, že mluví s&nbsp;AI?</summary><p>Ano. AI se vždy představí jako AI asistent vaší firmy. Nabídku a&nbsp;prodej dotahuje váš člověk.</p></details>
     <details class="card" data-t="b"><summary>Co když AI odpověď nezná?</summary><p>Nevymýšlí si. Na co nemá údaje, odpoví, že to upřesní kolega, a&nbsp;předá to s&nbsp;krátkým shrnutím.</p></details>
